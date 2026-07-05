@@ -129,7 +129,7 @@ export default function UmerCipherTool() {
         <div className="bg-white border border-slate-200 rounded-t-2xl px-5 py-2.5 flex items-center justify-between shadow-sm">
           <div className="flex items-center gap-6 text-xs font-normal text-slate-500">
             <span className={`pb-0.5 transition-all ${mode === 'textToCipher' ? 'text-cyan-600 font-medium border-b-2 border-cyan-500' : ''}`}>
-              {mode === 'textToCipher' ? 'English / Roman Urdu' : 'Encrypted Bitstream'}
+              {mode === 'textToCipher' ? 'Text' : 'Cipher'}
             </span>
             
             {/* Seamless Layout Switcher Arrow Button */}
@@ -144,7 +144,7 @@ export default function UmerCipherTool() {
             </button>
 
             <span className={`pb-0.5 transition-all ${mode === 'cipherToText' ? 'text-cyan-600 font-medium border-b-2 border-cyan-500' : ''}`}>
-              {mode === 'textToCipher' ? 'Encrypted Bitstream' : 'English / Roman Urdu'}
+              {mode === 'textToCipher' ? 'Cipher' : 'Text'}
             </span>
           </div>
           
